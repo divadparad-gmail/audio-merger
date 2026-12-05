@@ -1,0 +1,29 @@
+# Fichier temporaire des PIDs des serveurs (géré par START.bat / STOP.bat)
+.pids
+
+# Dépendances
+node_modules/
+
+# Variables d'environnement et secrets (seul le modèle est publié)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Sorties de build
+out/
+out-test/
+dist/
+tools/client/dist/
+tools/server/dist/
+
+# Caches, temporaires et archives de travail
+.vscode-test/
+.DS_Store
+Thumbs.db
+*.zip
+*.map
+
+# Sorties audio générées par erreur (voir cause du dossier « undefined »)
+tools/server/undefined/
